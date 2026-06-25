@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Обзор достопримечательностей Ростовской области: маршруты, галерея, контакты и полезные ссылки."
+    />
+    <title>Достопримечательности Ростовской области</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <div class="brand">
+          <h1 class="brand__title">Достопримечательности Ростовской области</h1>
+        </div>
+        <nav class="main-nav" role="tablist" aria-label="Разделы сайта">
+          <button type="button" class="tab-btn" role="tab" data-tab="home" aria-selected="false">Главная</button>
+          <button type="button" class="tab-btn" role="tab" data-tab="places" aria-selected="false">Объекты</button>
+          <button type="button" class="tab-btn" role="tab" data-tab="gallery" aria-selected="false">Галерея</button>
+          <button type="button" class="tab-btn" role="tab" data-tab="journey" aria-selected="false">Маршрут</button>
+          <button type="button" class="tab-btn" role="tab" data-tab="contacts" aria-selected="false">Контакты</button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="panel-home" class="tab-panel" role="tabpanel" aria-label="Главная">
+        <div class="hero">
+          <div class="hero__text">
+            <h2>Юг России: история, архитектура и Дон</h2>
+            <p class="lead">
+              Ростовская область объединяет крупные города, старинные станицы и памятники от античных времён до XX века.
+              Здесь удобно планировать выходные: от набережных Ростова-на-Дону до крепости в Азове и казачьих храмов
+              Старочеркасской.
+            </p>
+          </div>
+          <figure class="hero__figure">
+            <img
+              class="hero__img"
+              src="images/hero-rostov.png"
+              width="960"
+              height="540"
+              alt="Панорама Ростова-на-Дону: мосты через Дон и городской центр"
+              loading="eager"
+              decoding="async"
+              fetchpriority="high"
+            />
+          </figure>
+        </div>
+
+        <p class="divider">Преимущества маршрута</p>
+        <div class="stats-bar" aria-label="Краткая статистика региона">
+          <div class="stats-bar__item"><strong>6</strong><span>направлений</span></div>
+          <div class="stats-bar__item"><strong>4+</strong><span>дня маршрута</span></div>
+          <div class="stats-bar__item"><strong>23</strong><span>фото в галерее</span></div>
+          <div class="stats-bar__item"><strong>Дон</strong><span>главная река</span></div>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Логистика</h3>
+            <p>Через Ростов-на-Дону проходят федеральные трассы и железнодорожные направления; удобно строить кольцевые поездки по приазовским городам.</p>
+          </article>
+          <article class="card">
+            <h3>Разнообразие эпох</h3>
+            <p>В одном регионе — крепости, классицизм южных городов, православные соборы и музеи с мировым именем (в том числе связанные с А. П. Чеховым).</p>
+          </article>
+          <article class="card">
+            <h3>Набережные и парки</h3>
+            <p>Прогулочная инфраструктура Ростова-на-Дону, набережные Таганрога и зелёные зоны делают отдых комфортным в тёплое время года.</p>
+          </article>
+          <article class="card">
+            <h3>Гастрономия и ярмарки</h3>
+            <p>Южная кухня и местные продукты дополняют культурную программу: удобно совмещать экскурсии с обедами в исторических кварталах.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="panel-places" class="tab-panel" role="tabpanel" aria-label="Объекты">
+        <h2>Ключевые точки на карте области</h2>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Ростов-на-Дону</h3>
+            <p>
+              Административный центр и транспортный узел. Известен набережной, театральной архитектурой, Покровским собором на Соборной площади и музейными кластерами.
+              Крупный город на Дону сформировался как торговый и культурный центр региона.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Таганрог</h3>
+            <p>
+              Порт на Азовском море, родина А. П. Чехова. Старинная застройка, музеи писателя, набережная и памятники эпохи классицизма привлекают любителей литературы и морского климата.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Азов</h3>
+            <p>
+              История крепости на Дону восходит к древности; азовская крепость и земляные валы — популярный объект военно-исторического туризма.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Старочеркасская</h3>
+            <p>
+              Станица и музей-заповедник, связанные с историей донского казачества; Войсковой Воскресенский собор — одна из доминант силуэта поселения.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Новочеркасск</h3>
+            <p>
+              «Столица» донского казачества в XIX—XX веках; вознесенский войсковой всеказачий патриарший собор — крупнейшее культовое сооружение области.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Вёшинская</h3>
+            <p>
+              Станица на среднем Дону, центр Шолоховского района; родина и место жизни М. А. Шолохова, музей-заповедник писателя и пейзажи «Тихого Дона» привлекают литературный и речной туризм.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="panel-gallery" class="tab-panel" role="tabpanel" aria-label="Галерея">
+        <h2>Галерея</h2>
+        <div class="gallery-cards" id="gallery-cards"></div>
+      </section>
+
+      <section id="panel-journey" class="tab-panel" role="tabpanel" aria-label="Маршрут">
+        <h2>Планирование маршрута</h2>
+
+        <div class="route-presets" id="route-presets" aria-label="Готовые маршруты"></div>
+
+        <div class="route-layout">
+          <div class="route-map-panel">
+            <h3 class="route-section-title">Куда поедете</h3>
+            <div class="route-map" id="route-map" aria-live="polite"></div>
+            <p class="route-map-attrib">Карта: <a href="https://yandex.ru/maps/" target="_blank" rel="noopener noreferrer">Яндекс Карты</a></p>
+            <p class="route-map-caption" id="route-map-caption">Отметьте города на карте или в списке справа — линия покажет порядок поездки.</p>
+            <ol class="route-path-list" id="route-path-list" aria-label="Последовательность остановок"></ol>
+          </div>
+
+          <div class="route-builder-panel">
+            <section class="zero-block route-builder" aria-label="Конструктор маршрута">
+              <div class="zero-block__head">
+                <h3 class="zero-block__title">Остановки</h3>
+                <span class="zero-block__badge" id="route-badge">Выберите города</span>
+              </div>
+              <ul class="route-list" id="route-list"></ul>
+              <div class="route-builder__footer">
+                <div class="route-summary" id="route-summary">
+                  <p class="route-summary__days"><strong id="route-days">0</strong> дней</p>
+                  <p class="route-summary__text" id="route-text">Добавьте хотя бы одну остановку</p>
+                </div>
+                <div class="route-builder__actions">
+                  <button type="button" class="btn" id="route-save">Сохранить маршрут</button>
+                  <button type="button" class="btn btn--ghost" id="route-order">Заказать экскурсию</button>
+                  <button type="button" class="btn btn--ghost" id="route-gallery">Смотреть фото</button>
+                  <button type="button" class="btn btn--ghost" id="route-reset">Сбросить</button>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <section class="route-timeline-wrap" aria-label="Расписание по дням">
+          <h3 class="route-section-title">По дням</h3>
+          <div class="route-timeline" id="route-timeline"></div>
+        </section>
+      </section>
+
+      <section id="panel-contacts" class="tab-panel" role="tabpanel" aria-label="Контакты">
+        <h2>Контакты и карта</h2>
+        <div class="contact-grid">
+          <div>
+            <div class="address-block">
+              <p><strong>Адрес для ориентира на карте:</strong><br />344000, г. Ростов-на-Дону, пл. Соборная, 1а</p>
+              <p>Телефон справочной службы (пример): <a href="tel:+78632290909">+7 (863) 229-09-09</a><br />Электронная почта: <a href="mailto:info@rostov-tour.example">info@rostov-tour.example</a></p>
+              <p class="lead" style="font-size: 0.85rem">Замените телефон и почту на реальные при публикации проекта.</p>
+            </div>
+            <div class="map-wrap">
+              <iframe
+                title="Карта: площадь Соборная, Ростов-на-Дону"
+                loading="lazy"
+                allowfullscreen
+                src="https://yandex.ru/map-widget/v1/?ll=39.714500%2C47.225000&amp;z=16&amp;l=map&amp;lang=ru_RU&amp;pt=39.714500%2C47.225000%2Cpm2rdm"
+              ></iframe>
+            </div>
+          </div>
+          <div>
+            <h3>Форма заказа экскурсии</h3>
+            <form id="order-form" class="form" novalidate>
+              <label>
+                ФИО
+                <input type="text" name="name" autocomplete="name" required />
+              </label>
+              <label>
+                Электронная почта
+                <input type="email" name="email" autocomplete="email" required />
+              </label>
+              <label>
+                Телефон
+                <input type="tel" name="phone" autocomplete="tel" />
+              </label>
+              <label>
+                Направление
+                <select name="route" id="order-route" required>
+                  <option value="">Выберите направление</option>
+                  <option value="rostov">Ростов-на-Дону — городской тур</option>
+                  <option value="taganrog">Таганрог и Чеховские места</option>
+                  <option value="azov">Азов — крепость и музеи</option>
+                  <option value="cossack">Старочеркасская и Новочеркасск</option>
+                  <option value="combo">Комбинированный маршрут</option>
+                  <option value="custom" id="order-route-custom" hidden>Мой сохранённый маршрут</option>
+                </select>
+              </label>
+              <div class="order-route-preview" id="order-route-preview" hidden>
+                <p class="order-route-preview__label">Ваш маршрут</p>
+                <p class="order-route-preview__text" id="order-route-preview-text"></p>
+              </div>
+              <label>
+                Дата предполагаемого визита
+                <input type="date" name="date" />
+              </label>
+              <label>
+                Комментарий
+                <textarea name="message" placeholder="Количество человек, язык экскурсии, особые пожелания"></textarea>
+              </label>
+              <button type="submit" class="btn">Отправить заявку</button>
+            </form>
+
+            <h3>Соцсети</h3>
+            <div class="social">
+              <a class="social__vk" href="https://vk.com/pravitelstvo61" target="_blank" rel="noopener noreferrer">VK — Ростовская область</a>
+              <a class="social__vk" href="https://vk.com/rostovnadonu" target="_blank" rel="noopener noreferrer">VK — Ростов-на-Дону</a>
+              <a class="social__max" href="https://web.max.ru/RostovRegion" target="_blank" rel="noopener noreferrer">MAX — канал Правительства</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p>© 2026 Учебный проект «Достопримечательности Ростовской области».</p>
+        <p><a href="#home">К началу</a></p>
+      </div>
+    </footer>
+
+    <div id="place-modal" class="place-modal" role="dialog" aria-modal="true" aria-labelledby="place-modal-title" hidden>
+      <div class="place-modal__backdrop" data-close-place></div>
+      <div class="place-modal__panel">
+        <button type="button" class="place-modal__close" id="place-modal-close" aria-label="Закрыть">×</button>
+        <p class="place-modal__tag" id="place-modal-tag"></p>
+        <h2 id="place-modal-title"></h2>
+        <div class="place-collage" id="place-collage"></div>
+        <p class="place-fact" id="place-fact"></p>
+      </div>
+    </div>
+
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фото">
+      <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" aria-label="Предыдущее фото">‹</button>
+      <button type="button" class="lightbox__nav lightbox__nav--next" id="lightbox-next" aria-label="Следующее фото">›</button>
+      <button type="button" id="lightbox-close">Закрыть</button>
+      <img src="" alt="" />
+      <p class="lightbox__caption" id="lightbox-caption"></p>
+    </div>
+    <div id="toast" class="toast" role="status"></div>
+
+    <script src="gallery-data.js?v=12" defer></script>
+    <script src="app.js?v=12" defer></script>
+  </body>
+</html>
